@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Share a Solution | SOLVEIT</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
+    <a class="logo" href="index.html">SOLVE<span>IT</span></a><button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks"><li><a href="index.html">Home</a></li><li><a href="identify.html">Identify a Problem</a></li><li><a class="active" href="solutions.html">Share a Solution</a></li><li><a href="explore.html">Explore Ideas</a></li><li><a href="about.html">About</a></li></ul>
+  </nav></header>
+  <main class="container page-main">
+    <p class="eyebrow">Turn a thought into a next step</p><h1>Share a Solution</h1>
+    <p class="lead narrow">Have an idea that could help with a challenge? Explain it clearly. A practical solution can begin with one suggestion.</p>
+    <form id="solutionForm" class="form-card">
+      <label for="solutionTitle">Solution title</label><input id="solutionTitle" name="title" maxlength="80" placeholder="Give your idea a short title" required>
+      <label for="relatedProblem">Which problem could it help?</label><input id="relatedProblem" name="relatedProblem" maxlength="100" placeholder="Name or describe the problem" required>
+      <label for="solutionDescription">How would it work?</label><textarea id="solutionDescription" name="description" rows="5" maxlength="700" placeholder="Describe the steps and who could take part." required></textarea>
+      <label for="solutionName">Your name (optional)</label><input id="solutionName" name="author" maxlength="50" placeholder="Your name">
+      <button class="btn btn-primary" type="submit">Submit solution</button><p class="form-note" id="solutionMessage" role="status" aria-live="polite"></p>
+      <p class="form-note">This learning project saves submissions in this browser only. It does not send them to a server.</p>
+    </form>
+  </main>
+  <footer class="site-footer" aria-label="Site footer">
+  <div class="container footer-main">
+    <div class="footer-profile">
+      <img class="footer-avatar" src="assets/profile-photo.webp" alt="Portrait of Rusanganwa Placide">
+      <div class="footer-details">
+        <h2>RUSANGANWA PLACIDE</h2>
+        <p>Founder of Farajya Facebook Page | Researcher | Digital Creator</p>
+        <p>Email: <a href="mailto:farajyaplacide@gmail.com">farajyaplacide@gmail.com</a></p>
+        <p>Phone / WhatsApp: <a href="tel:+250792495327">+250 792 495 327</a></p>
+        <p>Location: Kayonza, Rwanda</p>
+      </div>
+    </div>
+    <nav class="footer-socials" aria-label="Social media links">
+      <a href="https://wa.me/250792495327" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a href="https://www.tiktok.com/@farajya_250" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a href="https://youtube.com/@farajya?si=6NtsJeZxXJtW1ueK" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">X</a>
+      <a href="https://www.facebook.com/farajya21" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> <strong>RUSANGANWA PLACIDE.</strong> All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

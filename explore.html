@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Ideas | SOLVEIT</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
+    <a class="logo" href="index.html">SOLVE<span>IT</span></a><button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks"><li><a href="index.html">Home</a></li><li><a href="identify.html">Identify a Problem</a></li><li><a href="solutions.html">Share a Solution</a></li><li><a class="active" href="explore.html">Explore Ideas</a></li><li><a href="about.html">About</a></li></ul>
+  </nav></header>
+  <main class="container page-main">
+    <p class="eyebrow">Learn from shared experiences</p><h1>Explore Ideas</h1>
+    <p class="lead narrow">Browse problems and possible solutions submitted on this device. Use the search box to find an idea by title, category or description.</p>
+    <div class="search-row"><label class="sr-only" for="ideaSearch">Search ideas</label><input id="ideaSearch" type="search" placeholder="Search problems and solutions..."><button id="clearSearch" class="btn btn-secondary" type="button">Clear</button></div>
+    <div class="tabs"><button class="tab-button active" data-filter="all" type="button">All</button><button class="tab-button" data-filter="problem" type="button">Problems</button><button class="tab-button" data-filter="solution" type="button">Solutions</button></div>
+    <div id="ideasList" class="ideas-list" aria-live="polite"></div>
+    <p class="form-note">Note: submissions are stored locally in the browser where they were entered. They are not shared between different devices or visitors.</p>
+  </main>
+  <footer class="site-footer" aria-label="Site footer">
+  <div class="container footer-main">
+    <div class="footer-profile">
+      <img class="footer-avatar" src="assets/profile-photo.webp" alt="Portrait of Rusanganwa Placide">
+      <div class="footer-details">
+        <h2>RUSANGANWA PLACIDE</h2>
+        <p>Founder of Farajya Facebook Page | Researcher | Digital Creator</p>
+        <p>Email: <a href="mailto:farajyaplacide@gmail.com">farajyaplacide@gmail.com</a></p>
+        <p>Phone / WhatsApp: <a href="tel:+250792495327">+250 792 495 327</a></p>
+        <p>Location: Kayonza, Rwanda</p>
+      </div>
+    </div>
+    <nav class="footer-socials" aria-label="Social media links">
+      <a href="https://wa.me/250792495327" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a href="https://www.tiktok.com/@farajya_250" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a href="https://youtube.com/@farajya?si=6NtsJeZxXJtW1ueK" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">X</a>
+      <a href="https://www.facebook.com/farajya21" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> <strong>RUSANGANWA PLACIDE.</strong> All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>

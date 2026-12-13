@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Identify a Problem | SOLVEIT</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
+    <a class="logo" href="index.html">SOLVE<span>IT</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li><li><a class="active" href="identify.html">Identify a Problem</a></li>
+      <li><a href="solutions.html">Share a Solution</a></li><li><a href="explore.html">Explore Ideas</a></li><li><a href="about.html">About</a></li>
+    </ul>
+  </nav></header>
+  <main class="container page-main">
+    <p class="eyebrow">Start with what you notice</p>
+    <h1>Identify a Problem</h1>
+    <p class="lead narrow">You do not need to have the answer straight away. Begin by explaining a challenge you have seen and how it affects people.</p>
+    <form id="problemForm" class="form-card">
+      <label for="problemTitle">Problem title</label>
+      <input id="problemTitle" name="title" type="text" maxlength="80" placeholder="e.g. Litter around the local market" required>
+      <label for="problemCategory">Area</label>
+      <select id="problemCategory" name="category" required>
+        <option value="">Choose an area</option><option>Environment and waste</option><option>Education</option><option>Youth employment</option><option>Agriculture</option><option>Transport</option><option>Community services</option><option>Other</option>
+      </select>
+      <label for="problemLocation">Where does it happen?</label>
+      <input id="problemLocation" name="location" type="text" maxlength="100" placeholder="Describe the place or area" required>
+      <label for="problemDescription">Describe the problem</label>
+      <textarea id="problemDescription" name="description" rows="5" maxlength="700" placeholder="What happens? Who is affected? Why does it matter?" required></textarea>
+      <label for="problemName">Your name (optional)</label>
+      <input id="problemName" name="author" type="text" maxlength="50" placeholder="Your name">
+      <button class="btn btn-primary" type="submit">Submit problem</button>
+      <p class="form-note" id="problemMessage" role="status" aria-live="polite"></p>
+      <p class="form-note">This learning project saves submissions in this browser only. It does not send them to a server.</p>
+    </form>
+  </main>
+  <footer class="site-footer" aria-label="Site footer">
+  <div class="container footer-main">
+    <div class="footer-profile">
+      <img class="footer-avatar" src="assets/profile-photo.webp" alt="Portrait of Rusanganwa Placide">
+      <div class="footer-details">
+        <h2>RUSANGANWA PLACIDE</h2>
+        <p>Founder of Farajya Facebook Page | Researcher | Digital Creator</p>
+        <p>Email: <a href="mailto:farajyaplacide@gmail.com">farajyaplacide@gmail.com</a></p>
+        <p>Phone / WhatsApp: <a href="tel:+250792495327">+250 792 495 327</a></p>
+        <p>Location: Kayonza, Rwanda</p>
+      </div>
+    </div>
+    <nav class="footer-socials" aria-label="Social media links">
+      <a href="https://wa.me/250792495327" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a href="https://www.tiktok.com/@farajya_250" target="_blank" rel="noopener noreferrer">TikTok</a>
+      <a href="https://youtube.com/@farajya?si=6NtsJeZxXJtW1ueK" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">X</a>
+      <a href="https://www.facebook.com/farajya21" target="_blank" rel="noopener noreferrer">Facebook</a>
+    </nav>
+  </div>
+  <div class="container footer-bottom">
+    <p>© <span id="year"></span> <strong>RUSANGANWA PLACIDE.</strong> All Rights Reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
