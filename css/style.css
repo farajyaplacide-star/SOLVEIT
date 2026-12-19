@@ -99,7 +99,7 @@ textarea{min-height:130px}
   --ink:#f4e9ea; --muted:#c5afb2; --paper:#1d0d10; --white:#241014;
   --line:#482027; --shadow:0 18px 48px rgba(0,0,0,.32);
 }
-body{background:#16090c;color:#f4e9ea}
+body{background:#000000;color:#f4e9ea}
 .site-header{background:rgba(5,5,6,.97);border-bottom:1px solid #3b171d;box-shadow:0 6px 24px rgba(0,0,0,.3)}
 .logo{color:#fff}.logo span{color:#ed535e}
 .nav-links a{color:#eee0e2}.nav-links a:hover,.nav-links a.active{color:#ff6972}
